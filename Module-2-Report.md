@@ -19,9 +19,9 @@
    - Design and code the typography page with the selected typefaces
 
 ## Feedback
-I received both positive and negative review for the redesign of Outback Nursery website. Some of my negative reviews were my navbar for mobile was not coded correctly. On my colours page color scheme was not appreciated and the neutral tones for the background was not correct. On my typography page the text was not chosen wisely because the body text typeface was not accessible. In my code the variables for the appropriate properties was not properly coded and the namespaces for every class was not created.
+I received both positive and negative review for the redesign of Outback Nursery website. The positive aspects of the project include a well-laid out top navbar that meets the design requirements, a functioning mobile hamburger menu, and a color link that is active on the color page. The colors chosen are appropriate for the client, and there is a clear definition for each color's use. Additionally, the typography selections are accessible, and the code is well-organized with the necessary files, variables, and namespaces.
 
-Although I received positive reviews that the website's top navigation bar is correctly laid out, and the side navigation is consistently present on desktop. Links are correctly redirect to their intended pages. On mobile, the navigation bar is streamlined to adjust the identifier and icon, and the hamburger menu is functioning as intended. The 'About Me' and 'Demo Site' links are properly displayed. On the Colors page, the active state of the 'Colour' link is confirmed, each color is assigned a class name, and the uses for each color are both identified and described clearly for easy understanding.        
+On the other hand, areas for improvement include the hover state on the template page, which does not consistently meet accessibility standards. There are questions about the neutrality of the background tones as the color combinations identified were not appreciated . There was uncertainty if the utility classes for each font are displayed and if the difference between fonts can be identified by visuals alone. Lastly, the consistency in the use of the BEM (Block, Element, Modifier) methodology needs to be addressed.
 
 
 ## Revisions
