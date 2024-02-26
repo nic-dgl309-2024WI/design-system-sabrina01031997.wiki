@@ -1,16 +1,16 @@
 # Report and Project Revisions
 ## Tasks
-1. **Design System Template Page**
+1. **Created a Design System Template Page for the redesign of Outback Nursery website**
    - Set up global styles
-     - Implement a CSS Reset to neutralize browser defaults
-     - Define global variables for consistent styling
-    - Design and code a responsive and accessible navigation bar
+     - Implemented a CSS Reset to neutralize browser defaults
+     - Defined global variables for consistent styling
+   - Designed a responsive and accessible navigation bar
 
 2. **Colours Page** 
-   - Select a harmonious and brand-appropriate color palette
-   - Define specific uses for each color to maintain consistency
-   - Ensure the color choices are accessible by testing against standard guidelines
-   - Design and code the page to display the chosen color scheme
+   - Selected a harmonious and brand-appropriate color palette
+   - Defined specific uses for each color to maintain consistency
+   - Ensured the color choices are accessible by testing against standard guidelines
+   - Designed and code the page to display the chosen color scheme
 
 3. **Typography Page**
    - Choose typefaces that reflect the brand's voice and improve readability
@@ -19,10 +19,11 @@
    - Design and code the typography page with the selected typefaces
 
 4. **Outback Nursery Redesign**
-   - Construct a basic HTML structure focusing on the content flow
-   - Perform accessibility testing to guarantee user inclusivity
+   - Constructed a basic HTML structure focusing on the content flow
+   - Performed accessibility testing to guarantee user inclusivity
 
 ## Feedback
+
 
 ## Revisions
 
