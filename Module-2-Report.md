@@ -25,5 +25,24 @@ On the other hand, areas for improvement include the hover state on the template
 
 
 ## Revisions
+The lists that I revised for my webpage
+
+* Changed the code so that the hover state on the Template page meets accessibility standards.
+* Confirmed that the active page is clearly identified in the navigation.
+* Checked that the side navigation is consistently present on the desktop version.
+* Reviewed the color selections to ensure they fit the client's requirements and brand identity.
+* Added the neutrality of the background tones to achieve the desired 60% neutrality.
+* Established clear class names for each color and ensure they are used correctly for text and background.
+* Clearly defined the uses for each color and ensure they are understandable from the descriptions provided.
+* Identify and correct any issues with color combinations to ensure they are appropriate and accessible.
+* On the Typography page, ensured that the link is active. 
+* Confirmed that the body text typeface is accessible.
+* Changed that the utility classes for each font are displayed and can be differentiated visually.
+* In the code, ensure that variables are used for the appropriate properties.
+* Applied namespacing to all existing CSS classes
+* Checked that every CSS rule set has a comment to describe it
+* Checked that the BEM methodology is used correctly and consistently.
 
 ## Reflection
+
+Completing the module tasks taught me how to make CSS code better for maintaining and expanding websites. I learned techniques like using CSS variables, organizing code with namespacing and and most importantly following BEM naming rules to make projects easier to handle as they approached. One thing I found really important was learning about design systems is that they are the basic to help keep projects consistent and make it easier to decide how things should look and work. This module showed me how planning and trying different things can lead to better designs over time, rather than just relying on sudden of creativity. Overall, this module changed how I see creativity. It's more about trying new things and improving them bit by bit. This way of working helps ideas grow and become more innovative. In the end, this module gave me useful skills and insights that will definitely help me with web development and design in the future.
