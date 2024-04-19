@@ -2,7 +2,9 @@
 
 ## Tasks
 
-i. List the tasks completed for this module.
+1. My Git Commits were not formatted correctly so I tried make a good commit.
+2. My Git Commits were not specific to the task the code accomplishes so I tried to make a constant git commit.
+3. In my Design system page I missed some namespaces  
 
 ## Feedback
 
