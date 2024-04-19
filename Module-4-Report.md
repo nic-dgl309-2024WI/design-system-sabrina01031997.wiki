@@ -2,13 +2,18 @@
 
 ## Tasks
 
-
+* Coded the Homepage and a Coming Soon page for the redesign of the Outback Nursery website by following wireframe.
+* Coded the styles.css for all the components used in my Homepage of to redesign the Outback Nursery website.
+* performed Quality Assurance Testing, HTML and CSS code validation, Performance Testing and Accessibility Testing for the Outback Nursery Homepage
+* Made a documentation report on the redesigning of the Outback Nursery website.
 
 ## Feedback
 
-I couldn't present on the presentation day but I show my design page to my friend and also got the feedback from instructor. The feedback that were received were focused on several key areas:
+* I couldn't present on the presentation day but I show my design page to my friend and also got the feedback from instructor. The feedback that were received were focused on several key areas:
 
-During your last assignment the feedback highlighted several areas for improvement across Git practices, code structure, and interface design. Specifically, your Git commit messages were noted as being too vague and not reflective of the specific tasks completed. In your code, there was a recommendation to add missing namespaces for better organization and to avoid using specific section titles in BEM class names to enhance reusability. Interface-wise, you were advised to complete the design system, streamline navigation by removing the redundant "Home" link, clarify the purpose of the "Discover More" CTA, and address various layout and accessibility issues, such as improving text contrast on images, ensuring consistency in container widths, adjusting vertical spacing, and optimizing text alignment and responsiveness, particularly for mobile views.
+* During your last assignment the feedback highlighted several areas for improvement across Git practices, code structure, and interface design. Specifically, your Git commit messages were noted as being too vague and not reflective of the specific tasks completed. 
+* In my code, there was a recommendation to add missing namespaces for better organization and to avoid using specific section titles in BEM class names to enhance reusability. 
+* Interface-wise, I was advised to complete the design system, streamline navigation by removing the redundant "Home" link, clarify the purpose of the "Discover More" CTA, and address various layout and accessibility issues, such as improving text contrast on images, ensuring consistency in container widths, adjusting vertical spacing, and optimizing text alignment and responsiveness, particularly for mobile views.
 
 ## Revisions
 **Improvements to Git Commit Practices**
