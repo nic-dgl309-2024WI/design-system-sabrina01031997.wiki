@@ -13,5 +13,12 @@
 
 ## Performance testing
 
+1. Desktop
+
 ![image](https://github.com/nic-dgl309-2024WI/design-system-sabrina01031997/assets/144160750/f9154f4a-9c51-4e44-a63e-1e18610d580e)
+
+2. Mobile
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-sabrina01031997/assets/144160750/a7446317-dc03-4da0-92ed-376151ba8c51)
+
 
