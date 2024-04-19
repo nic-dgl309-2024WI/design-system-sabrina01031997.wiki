@@ -2,6 +2,15 @@
 
 ## Tasks
 
+
+
+## Feedback
+
+I couldn't present on the presentation day but I show my design page to my friend and also got the feedback from instructor. The feedback that were received were focused on several key areas:
+
+During your last assignment the feedback highlighted several areas for improvement across Git practices, code structure, and interface design. Specifically, your Git commit messages were noted as being too vague and not reflective of the specific tasks completed. In your code, there was a recommendation to add missing namespaces for better organization and to avoid using specific section titles in BEM class names to enhance reusability. Interface-wise, you were advised to complete the design system, streamline navigation by removing the redundant "Home" link, clarify the purpose of the "Discover More" CTA, and address various layout and accessibility issues, such as improving text contrast on images, ensuring consistency in container widths, adjusting vertical spacing, and optimizing text alignment and responsiveness, particularly for mobile views.
+
+## Revisions
 **Improvements to Git Commit Practices**
 
 * Commit Format: Implemented a standardized format for commit messages, ensuring clarity and relevance.
@@ -24,12 +33,6 @@
 * Correct Text Justification: Fixed the large text blocks are now left-aligned to facilitate easier reading and better text flow.
 * Added Accordion Component: An accordion component has been introduced for efficient content management, allowing users to access information as needed without clutter.
 * Responsive Design Enhancements: The map now resizes correctly on mobile devices, ensuring full functionality and visibility regardless of the screen size
-
-## Feedback
-
-i. Summarize the feedback that you received from your group during your last presentation. (Module 1: slides provided by  your instructor - that pertain to you specifically)
-
-## Revisions
 
 i. Explain the revisions completed on your project in response to the feedback you received.
 
