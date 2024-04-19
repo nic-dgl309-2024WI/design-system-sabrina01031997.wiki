@@ -39,11 +39,9 @@
 * Added Accordion Component: An accordion component has been introduced for efficient content management, allowing users to access information as needed without clutter.
 * Responsive Design Enhancements: The map now resizes correctly on mobile devices, ensuring full functionality and visibility regardless of the screen size
 
-i. Explain the revisions completed on your project in response to the feedback you received.
-
 ## Reflection
 
-i. What did you learn? What would you do differently? Was anything unclear in the instructions? Did anything really ‘click’ for you in this part of your project? How are you feeling about your project overall? Any concerns?
+Reflecting on the work done for this assignment, I gained a deeper understanding of how classroom design principles can be effectively applied in real-world projects. I realized that web design continuously evolves through changes, which highlights the necessity of robust planning to ensure a smooth workflow. It's crucial to maintain an open mindset and actively seek and incorporate feedback. Successfully integrating all aspects of the project led to a great sense of achievement with the final outcomes. This approach not only improved my skills but also increased my confidence in handling similar projects in the future.
 
 ## Bonus Revisions
 
