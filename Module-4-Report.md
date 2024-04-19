@@ -41,11 +41,15 @@
 
 ## Reflection
 
-Reflecting on the work done for this assignment, I gained a deeper understanding of how classroom design principles can be effectively applied in real-world projects. I realized that web design continuously evolves through changes, which highlights the necessity of robust planning to ensure a smooth workflow. It's crucial to maintain an open mindset and actively seek and incorporate feedback. Successfully integrating all aspects of the project led to a great sense of achievement with the final outcomes. This approach not only improved my skills but also increased my confidence in handling similar projects in the future.
+* Reflecting on the work done for this assignment, I gained a deeper understanding of how classroom design principles can be effectively applied in real-world projects. 
+* I realized that web design continuously evolves through changes, which highlights the necessity of robust planning to ensure a smooth workflow. 
+* It's crucial to maintain an open mindset and actively seek and incorporate feedback.
+* Successfully integrating all aspects of the project led to a great sense of achievement with the final outcomes. 
+* This approach not only improved my skills but also increased my confidence in handling similar projects in the future.
 
 ## Bonus Revisions
 
-i. For up to 10 additional marks on your overall grade, explain any changes you made to previous assignments to improve your project overall.
+I tried to change the content strategy and sitemap to match the current website to make a match with the Design system pages for consistency.
 
 
 
