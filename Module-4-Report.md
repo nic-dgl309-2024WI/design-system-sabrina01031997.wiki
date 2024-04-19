@@ -2,9 +2,24 @@
 
 ## Tasks
 
-1. My Git Commits were not formatted correctly so I tried make a good commit.
-2. My Git Commits were not specific to the task the code accomplishes so I tried to make a constant git commit.
-3. In my Design system page I missed some namespaces  
+**Improvements to Git Commit Practices**
+
+* Commit Format: Implemented a standardized format for commit messages, ensuring clarity and relevance.
+* Specificity: Commit messages now explicitly describe the changes made, enhancing traceability and documentation.
+
+**Code Organization Enhancements**
+
+* Namespaces Added: Ensured all code components are within properly defined namespaces to avoid conflicts and enhance modularity.
+* BEM Naming Conventions: Updated BEM class names to be generic (e.g., changed c-featured-products__card to c-product-card), facilitating component reuse across different sections.
+
+**Interface Design Adjustments**
+
+Design System Completion: Fully documented and standardized design system for consistent component implementation.
+Navigation Streamlining: Removed redundant "Home" link to simplify the user navigation experience.
+CTA Redefinition: "Discover More" button now includes specific, actionable text linked to a detailed section on product benefits.
+Accessibility Improvements: Enhanced text visibility on hero images by adding semi-transparent overlays, adhering to accessibility standards.
+Layout Consistency: Standardized container widths and adjusted vertical spacing for a more uniform layout.
+Text Layout Optimization: Shifted from center-justification
 
 ## Feedback
 
