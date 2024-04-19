@@ -21,4 +21,9 @@
 
 ![image](https://github.com/nic-dgl309-2024WI/design-system-sabrina01031997/assets/144160750/a7446317-dc03-4da0-92ed-376151ba8c51)
 
+## Accessibility testing
+
+![image](https://github.com/nic-dgl309-2024WI/design-system-sabrina01031997/assets/144160750/c24bd3e8-5bc3-4fc3-9978-3ba6c50e1cbd)
+
+
 
