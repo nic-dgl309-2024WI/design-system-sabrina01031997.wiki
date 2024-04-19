@@ -14,12 +14,12 @@
 
 **Interface Design Adjustments**
 
-Design System Completion: Fully documented and standardized design system for consistent component implementation.
-Navigation Streamlining: Removed redundant "Home" link to simplify the user navigation experience.
-CTA Redefinition: "Discover More" button now includes specific, actionable text linked to a detailed section on product benefits.
-Accessibility Improvements: Enhanced text visibility on hero images by adding semi-transparent overlays, adhering to accessibility standards.
-Layout Consistency: Standardized container widths and adjusted vertical spacing for a more uniform layout.
-Text Layout Optimization: Shifted from center-justification
+* Design System Completion: Fully documented and standardized design system for consistent component implementation.
+* Navigation Streamlining: Removed redundant "Home" link to simplify the user navigation experience.
+* CTA Redefinition: "Discover More" button now includes specific, actionable text linked to a detailed section on product benefits.
+* Accessibility Improvements: Enhanced text visibility on hero images by adding semi-transparent overlays, adhering to accessibility standards.
+* Layout Consistency: Standardized container widths and adjusted vertical spacing for a more uniform layout.
+* Text Layout Optimization: Shifted from center-justification
 
 ## Feedback
 
